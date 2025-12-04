@@ -9,8 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@clerk/nextjs": "4.29.12",
+    "@clerk/nextjs": "^6.35.6",
+    "@prisma/client": "^6.19.0",
     "next": "16.0.7",
+    "prisma": "^6.19.0",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
